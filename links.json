@@ -1,0 +1,6 @@
+{
+  "site": "https://www.balaroti.com.br",
+  "fotos": "https://balaroti.fbitsstatic.net",
+  "ponto_portal": "https://gp.balaroti.com.br:8181/gestaoponto-frontend/login",
+  "ponto_api": "https://gp.balaroti.com.br:8181/gestaoponto-backend/api/"
+}

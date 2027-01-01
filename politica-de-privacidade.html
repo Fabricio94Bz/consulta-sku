@@ -1,24 +1,110 @@
-<!doctype html>
-<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Política de privacidade · Consulta SKU</title>
-<style>body{margin:0;background:#f5f7fa;color:#22354a;font:17px/1.65 system-ui,sans-serif}header{background:#142335;color:white;border-bottom:5px solid #ff902e}main,section{max-width:730px;margin:auto;padding:32px 6%}h1,h2{line-height:1.2}h1{font-size:clamp(30px,6vw,44px);margin:14px 0}h2{font-size:23px;margin-top:36px}b{color:#ffae62;letter-spacing:.1em}a{color:#075da0}footer{border-top:1px solid #c5ced8;margin-top:32px}small{color:#cbd7e4}</style>
-<header><section><b>CONSULTA SKU</b><h1>Política de privacidade</h1><small>FsB · com.fsb.sku · 29 de dezembro de 2026</small></section></header>
-<main>Esta política descreve como a versão do Consulta SKU para Google Play trata informações ao consultar produtos, criar notas ou acessar o ponto eletrônico. O aplicativo é desenvolvido pela FsB. As consultas de produtos não exigem login no portal de ponto.
-<h2>Produtos, preços e CEP</h2>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Consulta SKU</title>
+<style>
+:root{--bg:#f6f7f9;--card:#fff;--text:#1a1d28;--soft:#4f5567;--line:#e1e5ec;--accent:#2f55d4;--note:#eef2ff;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#10141c;--card:#181e29;--text:#eef1f6;--soft:#b6bece;--line:#2a3242;--accent:#9db4ff;--note:#1f2840}}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+a{color:var(--accent)}
+.header{background:#161b27;color:#fff;padding:48px 20px 40px;text-align:center}
+.header h1{font-size:clamp(1.6rem,5vw,2.1rem);line-height:1.2;margin-bottom:14px}
+.badge{display:inline-block;background:#2b365c;color:#cdd8ff;font-size:.95rem;font-weight:600;padding:4px 16px;border-radius:99px}
+.update{color:#b3bacb;font-size:.875rem;margin-top:12px}
+.header a{color:#cdd8ff}
+.container{max-width:820px;margin:0 auto;padding:32px 20px 48px}
+.lead{margin-bottom:24px}
+.toc,section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px 30px;margin-bottom:18px}
+.toc h2{font-size:1rem;margin-bottom:12px}
+.toc ol{padding-left:22px;columns:2;column-gap:36px}
+.toc li{font-size:.925rem;padding:2px 0;color:var(--soft);break-inside:avoid}
+.toc a{text-decoration:none}
+.toc a:hover{text-decoration:underline}
+section{scroll-margin-top:12px}
+section h2{font-size:1.2rem;line-height:1.35;margin-bottom:14px}
+.num{color:var(--accent);margin-right:6px}
+section h3{font-size:1rem;margin:18px 0 8px}
+section p,section li,.box{color:var(--soft)}
+section p,section ul{margin-bottom:12px}
+section>:last-child,.box>:last-child{margin-bottom:0}
+section ul{padding-left:22px}
+section li{margin-bottom:6px}
+section strong{color:var(--text)}
+.box{background:var(--note);border-radius:8px;padding:14px 18px;margin:14px 0}
+.footer{border-top:1px solid var(--line);color:var(--soft);font-size:.875rem;text-align:center;padding:26px 20px 34px}
+.footer p+p{margin-top:8px}
+@media (max-width:600px){.toc ol{columns:1}.toc,section{padding:20px 18px}.header{padding:36px 18px 30px}}
+</style>
+</head>
+<body>
+
+<header class="header">
+<h1>Política de Privacidade</h1>
+<span class="badge">Consulta SKU</span>
+<p class="update">Última atualização: 29 de dezembro de 2026 · com.fsb.sku</p>
+</header>
+
+<main class="container">
+<div class="lead">
+<p>Esta política descreve como a versão do Consulta SKU para Google Play trata informações ao consultar produtos, criar notas ou acessar o ponto eletrônico. O aplicativo é desenvolvido pela FsB. As consultas de produtos não exigem login no portal de ponto.</p>
+</div>
+
+<nav class="toc">
+<h2>Índice</h2>
+<ol>
+<li><a href="#s1">Produtos, preços e CEP</a></li>
+<li><a href="#s2">Pesquisa por voz e câmera</a></li>
+<li><a href="#s3">Gestão de ponto</a></li>
+<li><a href="#s4">Conexões e terceiros</a></li>
+<li><a href="#s5">Como controlar e apagar seus dados</a></li>
+<li><a href="#s6">Contato e direitos</a></li>
+</ol>
+</nav>
+
+<section id="s1">
+<h2><span class="num">1.</span>Produtos, preços e CEP</h2>
 <p>Para localizar produtos, obter preços regionais e calcular frete, o app envia termos de busca, códigos de produtos e o CEP configurado aos serviços da Balaroti. O site é carregado em uma janela integrada e pode usar cookies e armazenamento local. Imagens também são solicitadas à rede de distribuição de conteúdo da loja. O app não usa GPS.</p>
 <p>O app guarda no celular o CEP, o histórico de consultas, vínculos entre códigos de barras e SKUs e suas notas. A lista de histórico e as notas não são enviadas à FsB. Ao compartilhar um cartão de produto, o aplicativo escolhido por você recebe a imagem e informações como nome, preço, link e, quando indicado no cartão, o CEP. Confira o cartão antes de enviá-lo.</p>
-<h2>Pesquisa por voz e câmera</h2>
+</section>
+
+<section id="s2">
+<h2><span class="num">2.</span>Pesquisa por voz e câmera</h2>
 <p>Ao tocar no microfone, você abre o serviço de reconhecimento de fala configurado no Android. Ele pode enviar áudio ao provedor para transcrição, conforme suas configurações. O Consulta SKU não grava o áudio. Recebe o texto reconhecido e faz a pesquisa no site da Balaroti. Você pode usar o teclado.</p>
 <p>Com sua permissão, o leitor processa as imagens no aparelho para identificar códigos de barras. O leitor não grava nem transmite as imagens da câmera. O código identificado pode ser usado na consulta de produtos. Você também pode digitar o código.</p>
-<h2>Gestão de ponto</h2>
+</section>
+
+<section id="s3">
+<h2><span class="num">3.</span>Gestão de ponto</h2>
 <p>Este recurso é opcional e destinado a usuários autorizados pela empresa. Ao entrar, o app envia usuário e senha por HTTPS ao serviço de ponto da Balaroti para autenticação. Usa uma credencial de sessão para consultar marcações, banco de horas, espelhos e pendências de assinatura. A assinatura é feita no portal da empresa. A FsB não recebe uma cópia das credenciais em servidor próprio.</p>
 <p>Se você escolher lembrar o acesso, o app guarda usuário e senha cifrados no aparelho com uma chave protegida pelo Android Keystore. Com entrada automática, pode guardar também a credencial de sessão. Sair desativa a entrada automática, mas pode manter o acesso lembrado. Para apagar todas as credenciais locais, limpe os dados do aplicativo.</p>
 <p>O app pode consultar pendências em segundo plano com o acesso salvo. Se permitir notificações, avisos sobre o ponto podem aparecer na tela bloqueada. Você pode ocultá-los nas configurações do Android. Os PDFs baixados podem permanecer em Downloads e ficar acessíveis ao leitor escolhido por você.</p>
-<h2>Conexões e terceiros</h2>
+</section>
+
+<section id="s4">
+<h2><span class="num">4.</span>Conexões e terceiros</h2>
 <p>O app consulta um arquivo público de configuração no GitHub para atualizar endereços de serviço. As conexões usam HTTPS. GitHub, Balaroti e os serviços de imagens podem receber o endereço IP, data, hora e informações técnicas das solicitações. Cada serviço mantém seus próprios registros conforme suas práticas. Consulte a <a href="https://docs.github.com/pt/site-policy/privacy-policies/github-general-privacy-statement">política do GitHub</a> e o <a href="https://www.balaroti.com.br/">site da Balaroti</a>.</p>
 <p>A FsB não vende dados pessoais nem usa o app para anúncios direcionados. Ao abrir uma página externa, o navegador e o site de destino passam a tratar a navegação.</p>
-<h2>Como controlar e apagar seus dados</h2>
+</section>
+
+<section id="s5">
+<h2><span class="num">5.</span>Como controlar e apagar seus dados</h2>
 <p>Você pode editar o CEP e excluir notas pelo aplicativo. Dados salvos permanecem até serem substituídos ou apagados. Para remover os dados locais de uma só vez, vá a Configurações do Android → Aplicativos → Consulta SKU → Armazenamento → Limpar dados, ou desinstale o app. Isso também apaga suas notas. Exclua separadamente PDFs em Downloads, cartões compartilhados e dados do navegador externo.</p>
 <p>Você pode revogar o acesso à câmera e desativar notificações nas configurações do Android. Remover o app não altera registros trabalhistas nem exclui sua conta corporativa. Para corrigir registros de ponto ou gerenciar essa conta, procure o RH da empresa.</p>
-<footer><h2>Contato e direitos</h2><p>Para dúvidas ou pedidos de acesso, correção ou exclusão de dados tratados pela FsB, escreva para <a href="mailto:iptvxfsb@gmail.com">iptvxfsb@gmail.com</a>. Não envie senhas nem documentos de ponto por e-mail. Atualizações desta política serão publicadas nesta página com a data da revisão.</p></footer></main></html>
+</section>
 
+<section id="s6">
+<h2><span class="num">6.</span>Contato e direitos</h2>
+<p>Para dúvidas ou pedidos de acesso, correção ou exclusão de dados tratados pela FsB, escreva para <a href="mailto:iptvxfsb@gmail.com">iptvxfsb@gmail.com</a>. Não envie senhas nem documentos de ponto por e-mail. Atualizações desta política serão publicadas nesta página com a data da revisão.</p>
+</section>
+</main>
+
+<footer class="footer">
+<p><strong>Consulta SKU</strong> — FsB · <a href="consulta-sku-termos.html">Termos de Uso</a> · <a href="mailto:iptvxfsb@gmail.com">iptvxfsb@gmail.com</a></p>
+</footer>
+
+</body>
+</html>

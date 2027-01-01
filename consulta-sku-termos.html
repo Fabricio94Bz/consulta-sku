@@ -1,31 +1,136 @@
-<!doctype html>
-<html lang="pt-BR"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Termos de Uso | Consulta SKU</title>
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Termos de Uso — Consulta SKU</title>
 <style>
-*{box-sizing:border-box}body{margin:auto;max-width:760px;padding:44px 22px 70px;background:#0d171b;color:#e6f2ef;font:17px/1.65 system-ui,sans-serif}header{border-bottom:1px solid #355052;padding-bottom:22px}strong,a{color:#8ce5cf}h1,h2{line-height:1.22}h1{font-size:clamp(30px,6vw,46px);margin:16px 0}h2{font-size:22px;margin:34px 0 10px}small{color:#aac0c1}p{margin:10px 0}header strong{color:#ff9138}a{overflow-wrap:anywhere}footer{margin-top:36px;padding:20px;background:#19292e;border-radius:18px}footer h2{margin-top:0}
+:root{--bg:#f6f7f9;--card:#fff;--text:#1a1d28;--soft:#4f5567;--line:#e1e5ec;--accent:#2f55d4;--note:#eef2ff;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#10141c;--card:#181e29;--text:#eef1f6;--soft:#b6bece;--line:#2a3242;--accent:#9db4ff;--note:#1f2840}}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font:16px/1.7 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-wrap:anywhere}
+a{color:var(--accent)}
+.header{background:#161b27;color:#fff;padding:48px 20px 40px;text-align:center}
+.header h1{font-size:clamp(1.6rem,5vw,2.1rem);line-height:1.2;margin-bottom:14px}
+.badge{display:inline-block;background:#2b365c;color:#cdd8ff;font-size:.95rem;font-weight:600;padding:4px 16px;border-radius:99px}
+.update{color:#b3bacb;font-size:.875rem;margin-top:12px}
+.header a{color:#cdd8ff}
+.container{max-width:820px;margin:0 auto;padding:32px 20px 48px}
+.lead{margin-bottom:24px}
+.toc,section{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:26px 30px;margin-bottom:18px}
+.toc h2{font-size:1rem;margin-bottom:12px}
+.toc ol{padding-left:22px;columns:2;column-gap:36px}
+.toc li{font-size:.925rem;padding:2px 0;color:var(--soft);break-inside:avoid}
+.toc a{text-decoration:none}
+.toc a:hover{text-decoration:underline}
+section{scroll-margin-top:12px}
+section h2{font-size:1.2rem;line-height:1.35;margin-bottom:14px}
+.num{color:var(--accent);margin-right:6px}
+section h3{font-size:1rem;margin:18px 0 8px}
+section p,section li,.box{color:var(--soft)}
+section p,section ul{margin-bottom:12px}
+section>:last-child,.box>:last-child{margin-bottom:0}
+section ul{padding-left:22px}
+section li{margin-bottom:6px}
+section strong{color:var(--text)}
+.box{background:var(--note);border-radius:8px;padding:14px 18px;margin:14px 0}
+.footer{border-top:1px solid var(--line);color:var(--soft);font-size:.875rem;text-align:center;padding:26px 20px 34px}
+.footer p+p{margin-top:8px}
+@media (max-width:600px){.toc ol{columns:1}.toc,section{padding:20px 18px}.header{padding:36px 18px 30px}}
 </style>
-<header><strong>Consulta SKU</strong><h1>Termos de Uso</h1><small>Termos de Serviço · Versão 1.0 · com.fsb.sku · 1 de janeiro de 2027</small></header>
-<main><p>Estes termos explicam as condições para usar o aplicativo Consulta SKU, desenvolvido pela FsB.</p>
-<h2>Aceitação</h2>
+</head>
+<body>
+
+<header class="header">
+<h1>Termos de Uso</h1>
+<span class="badge">Consulta SKU</span>
+<p class="update">Última atualização: 1 de janeiro de 2027 · com.fsb.sku</p>
+</header>
+
+<main class="container">
+<div class="lead">
+<p>Estes termos explicam as condições para usar o aplicativo Consulta SKU, desenvolvido pela FsB.</p>
+</div>
+
+<nav class="toc">
+<h2>Índice</h2>
+<ol>
+<li><a href="#s1">Aceitação</a></li>
+<li><a href="#s2">O que o app faz</a></li>
+<li><a href="#s3">Produtos, preços e frete</a></li>
+<li><a href="#s4">Gestão de ponto</a></li>
+<li><a href="#s5">Serviços externos</a></li>
+<li><a href="#s6">Uso permitido</a></li>
+<li><a href="#s7">Responsabilidade</a></li>
+<li><a href="#s8">Privacidade</a></li>
+<li><a href="#s9">Mudanças no app e nos termos</a></li>
+<li><a href="#s10">Lei aplicável</a></li>
+<li><a href="#s11">Contato</a></li>
+</ol>
+</nav>
+
+<section id="s1">
+<h2><span class="num">1.</span>Aceitação</h2>
 <p>Ao instalar ou usar o Consulta SKU, você concorda com estes termos. Se não concordar, não use o aplicativo. Você pode encerrar o uso a qualquer momento desinstalando o app.</p>
-<h2>O que o app faz</h2>
+</section>
+
+<section id="s2">
+<h2><span class="num">2.</span>O que o app faz</h2>
 <p>O Consulta SKU permite consultar produtos pelo código, guardar notas e, para pessoas autorizadas pela empresa, consultar marcações de ponto, banco de horas e espelhos em PDF. O uso do app é gratuito e sem anúncios.</p>
-<h2>Produtos, preços e frete</h2>
+</section>
+
+<section id="s3">
+<h2><span class="num">3.</span>Produtos, preços e frete</h2>
 <p>As informações de produtos, preços regionais e frete vêm dos serviços da Balaroti e podem mudar ou estar desatualizadas no celular. O app serve para consulta: não vende produtos e não garante preço, estoque ou prazo. Valem as condições informadas pela loja no momento da compra.</p>
-<h2>Gestão de ponto</h2>
+</section>
+
+<section id="s4">
+<h2><span class="num">4.</span>Gestão de ponto</h2>
 <p>O acesso aos registros reais exige credenciais válidas e autorização da empresa. Use somente a sua própria conta e não compartilhe sua senha. A conta de demonstração mostra apenas dados fictícios.</p>
 <p>O app exibe as informações recebidas do serviço de ponto e não substitui os registros oficiais. Confira o espelho antes de assinar. Para corrigir marcações, saldo ou acesso, procure o RH da empresa.</p>
-<h2>Serviços externos</h2>
+</section>
+
+<section id="s5">
+<h2><span class="num">5.</span>Serviços externos</h2>
 <p>O app depende de serviços de terceiros, que têm regras próprias e podem mudar, falhar ou deixar de funcionar. O uso da internet pode consumir seu plano de dados.</p>
-<h2>Uso permitido</h2>
+</section>
+
+<section id="s6">
+<h2><span class="num">6.</span>Uso permitido</h2>
 <p>Você pode usar o app para fins lícitos. Não é permitido acessar contas de outras pessoas, tentar burlar a autenticação ou prejudicar os serviços consultados. Não é permitido distribuir versões modificadas que se passem pelo Consulta SKU. Os direitos sobre o aplicativo pertencem à FsB.</p>
-<h2>Responsabilidade</h2>
+</section>
+
+<section id="s7">
+<h2><span class="num">7.</span>Responsabilidade</h2>
 <p>O app é fornecido no estado em que se encontra, sem garantia de funcionamento sem interrupções ou erros. Na medida permitida pela lei, a FsB não responde por decisões tomadas com base em preços, saldos ou marcações desatualizados, nem por falhas dos serviços externos.</p>
 <p>Nada nestes termos exclui direitos garantidos pela lei, incluindo o Código de Defesa do Consumidor.</p>
-<h2>Privacidade</h2>
+</section>
+
+<section id="s8">
+<h2><span class="num">8.</span>Privacidade</h2>
 <p>O tratamento de informações é explicado na <a href="https://fabricio94bz.github.io/consulta-sku/politica-de-privacidade.html">Política de Privacidade</a>.</p>
-<h2>Mudanças no app e nos termos</h2>
+</section>
+
+<section id="s9">
+<h2><span class="num">9.</span>Mudanças no app e nos termos</h2>
 <p>Podemos atualizar, alterar ou encerrar o app ou alguma de suas funções. Mudanças nestes termos serão publicadas nesta página com a data revisada e valem a partir da publicação.</p>
-<h2>Lei aplicável</h2>
+</section>
+
+<section id="s10">
+<h2><span class="num">10.</span>Lei aplicável</h2>
 <p>Estes termos seguem as leis do Brasil. Fica indicado o foro de Curitiba, Paraná, sem prejuízo do direito do consumidor de recorrer ao foro do seu domicílio e das proteções obrigatórias do país onde mora.</p>
-</main><footer><h2>Contato</h2><p>Dúvidas ou pedidos sobre estes termos: fale com a FsB pelo e-mail <a href="mailto:iptvxfsb@gmail.com">iptvxfsb@gmail.com</a>.</p></footer></html>
+</section>
+
+<section id="s11">
+<h2><span class="num">11.</span>Contato</h2>
+<p>Dúvidas ou pedidos sobre estes termos: fale com a FsB pelo e-mail <a href="mailto:iptvxfsb@gmail.com">iptvxfsb@gmail.com</a>.</p>
+</section>
+</main>
+
+<footer class="footer">
+<p><strong>Consulta SKU</strong> — FsB · <a href="politica-de-privacidade.html">Política de Privacidade</a> · <a href="mailto:iptvxfsb@gmail.com">iptvxfsb@gmail.com</a></p>
+</footer>
+
+</body>
+</html>
